@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<molecule xmlns="http://www.xml-cml.org/schema" xmlns:cml="http://www.xml-cml.org/dictionary/cml" xmlns:units="http://www.xml-cml.org/unit/nonSi" xmlns:xsd="http://www.w3c.org/2001/XMLSchema" xmlns:iupac="http://www.iupac.org">
+  <atomArray>
+    <atom id="a1" elementType="Cl" x3="-0.380967" y3="0.268042" z3="0.841467" />
+    <atom id="a2" elementType="Bi" x3="2.0238" y3="-0.376973" z3="1.0565" />
+    <atom id="a3" elementType="Cl" x3="2.50488" y3="0.677089" z3="-1.15771" />
+    <atom id="a4" elementType="Cl" x3="2.50487" y3="1.79487" z3="2.1953" />
+  </atomArray>
+  <bondArray>
+    <bond atomRefs2="a1 a2" order="1" />
+    <bond atomRefs2="a2 a3" order="1" />
+    <bond atomRefs2="a2 a4" order="1" />
+  </bondArray>
+</molecule>
